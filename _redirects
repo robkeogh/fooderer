@@ -1,0 +1,8 @@
+# Old WordPress addresses -> new pages (Cloudflare Pages format: from  to  status)
+/home                 /                       301
+/about                /about-fooderer/        301
+/contact              /contact-fooderer/      301
+/register             /profile-setup/         301
+/privacy-policy       /privacy/               301
+/watch                /a-week-with-fooderer/  301
+/simulation           https://claude.ai/artifact/SpiNAcsMnMETj5X7nrtcPW  302
