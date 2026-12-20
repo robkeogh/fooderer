@@ -4,16 +4,66 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>About Fooderer</title>
-<meta name="description" content="Restaurants don't start with recipes. Neither should you.">
+<meta name="description" content="Fooderer is curated home provisioning: a professional providore every week and your own Kitchen Coach every day, curated to your budget, diet and lifestyle.">
 <link rel="canonical" href="https://fooderer.com/about-fooderer/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="About Fooderer">
-<meta property="og:description" content="Restaurants don't start with recipes. Neither should you.">
+<meta property="og:description" content="Curated home provisioning: a professional providore every week and your own Kitchen Coach every day.">
 <meta property="og:url" content="https://fooderer.com/about-fooderer/">
 <meta property="og:image" content="https://fooderer.com/img/IMG_HERO_WK44_01.jpg">
 <link rel="icon" href="/img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Quicksand:wght@600;700&display=swap">
 <link rel="stylesheet" href="/site.css">
+<style>
+.ab{--lime:#A7C00D;--lime-d:#7f9208;--ink:#484848;--ink-2:#2b2b2b;--soft:#6e6d64;--cream:#F0EEE0;--dark:#1b1c17}
+.ab h1,.ab h2,.ab h3{font-family:Poppins,sans-serif;color:var(--ink-2);margin:0;letter-spacing:-.01em;text-wrap:balance}
+.ab h1{font-size:clamp(2.1rem,5vw,3.3rem);line-height:1.05;font-weight:700}
+.ab h2{font-size:clamp(1.7rem,3.4vw,2.3rem);line-height:1.1;font-weight:600}
+.ab h3{font-size:1.1rem;line-height:1.25;font-weight:600}
+.ab p{margin:0}
+.ab .band{padding:clamp(56px,8vw,112px) max(5vw,16px)}
+.ab .in{max-width:1100px;margin:0 auto}
+.ab .kicker{font:700 .95rem Quicksand,sans-serif;color:var(--lime-d);margin-bottom:.7rem}
+.ab .lede{font-size:1.15rem;max-width:38em;margin-top:1.1rem}
+.ab .body{max-width:40em;margin-top:1rem}
+.ab .body+.body{margin-top:.9rem}
+.ab .dark{background:var(--dark);color:#d9d8cc}
+.ab .dark h1,.ab .dark h2,.ab .dark h3{color:#fff}
+.ab .dark .kicker{color:#c2db2a}
+.ab .cream{background:var(--cream)}
+.ab .hero{position:relative;overflow:hidden}
+.ab .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.28}
+.ab .hero .in{position:relative}
+.ab .split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,3vw,40px);margin-top:2.2rem}
+.ab .card{background:#fff;border-radius:18px;padding:28px;border:1px solid #dedbc8}
+.ab .card.on{background:var(--dark);color:#d9d8cc;border-color:var(--dark)}
+.ab .card.on h3{color:#fff}
+.ab .card .tag{font:700 .8rem Quicksand,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--soft);margin-bottom:.5rem}
+.ab .card.on .tag{color:#c2db2a}
+.ab .card p{margin-top:.6rem}
+.ab .two{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(28px,5vw,64px);align-items:center}
+.ab .ph{border-radius:20px;overflow:hidden;aspect-ratio:4/5}
+.ab .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.ab .five{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:2.2rem}
+.ab .five div{background:#fff;border-radius:16px;padding:20px 18px;border-top:4px solid var(--lime)}
+.ab .five p{font-size:.95rem;color:var(--soft);margin-top:.4rem}
+.ab .note{margin-top:1.6rem;font-weight:600;color:var(--ink-2)}
+.ab .dark .note{color:#fff}
+.ab .careers{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:2rem}
+.ab .careers div{border-left:3px solid var(--lime);padding:4px 0 4px 18px}
+.ab .careers .tag{font:700 .8rem Quicksand,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--soft)}
+.ab .careers p{margin-top:.4rem;font-size:.97rem}
+.ab .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:2rem}
+.ab .steps div{background:#26271f;border-radius:16px;padding:22px}
+.ab .steps b{display:block;font:700 1.6rem Poppins,sans-serif;color:#c2db2a}
+.ab .steps p{margin-top:.4rem}
+.ab .btns{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.8rem}
+.ab .btn.ghost{border-color:var(--ink-2);color:var(--ink-2)}
+.ab .dark .btn.ghost{border-color:#F4F2E6;color:#F4F2E6}
+.ab a.inline{color:var(--lime-d);font-weight:600}
+@media(max-width:860px){.ab .split,.ab .two,.ab .careers,.ab .steps{grid-template-columns:1fr}.ab .five{grid-template-columns:1fr 1fr}.ab .ph{aspect-ratio:4/3}}
+</style>
+
 
 </head>
 <body>
@@ -23,11 +73,126 @@
   <nav aria-label="Main"><a href="/">Home</a><a href="/about-fooderer/">About</a><a href="/contact-fooderer/">Contact</a><a class="cta" href="/contact-fooderer/">Contact us</a></nav>
 </div></header>
 <main id="main">
-<div class="page">
-  <p class="kicker">About</p>
-  <h1>About Fooderer</h1>
-  <p class="lede">Restaurants don't start with recipes. Neither should you.</p>
-  <div class="todo"><b>Move across from the current site:</b> the rest of today's About page ("Built from both sides of the shelf", "Where Fooderer works: before you shop" and the sections after). Copy the HTML from its Elementor HTML widget and paste it here, or send it to Claude to drop in.</div>
+<div class="ab">
+
+  <section class="band dark hero">
+    <img src="/img/IMG_HERO_WK44_01.jpg" alt="" aria-hidden="true">
+    <div class="in">
+      <p class="kicker">About Fooderer</p>
+      <h1>Restaurants don't start with recipes.<br>Neither should you.</h1>
+      <p class="lede">Fooderer is curated home provisioning. Each week a professional providore turns your local supermarket specials into one fully priced shopping list, curated to create a week of dinner options matched precisely to your budget, diet and lifestyle. Then your own Kitchen Coach sees that curation through the kitchen, to the plate, on call all week by text or voice.</p>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="in two">
+      <div>
+        <p class="kicker">The problem</p>
+        <h2>What's for dinner?</h2>
+        <p class="body">For most households, dinner gets decided too late to plan. By then it's whatever is in the fridge, a rushed shop, or takeaway.</p>
+        <p class="body">Our grandparents kept a well-provisioned home, ready for any night. They made a meal from whatever was in the pantry, fridge and freezer. Somewhere along the way we lost that skill, and the week's specials rarely line up with the meals we planned, our budget or our diet.</p>
+        <p class="body">Food is one of the biggest costs in any household. Feeding a family well, on budget, every night, is a serious job.</p>
+      </div>
+      <div class="ph"><img src="/img/IMG_HERO_SHOP_01.jpg" alt="A shopper choosing carrots in the supermarket produce aisle" loading="lazy"></div>
+    </div>
+  </section>
+
+  <section class="band cream">
+    <div class="in">
+      <p class="kicker">The logic gap</p>
+      <h2>In good restaurants, the menu starts with a trip to the markets.</h2>
+      <div class="split">
+        <div class="card">
+          <p class="tag">Recipe first: how you're told it works</p>
+          <h3>One recipe, one shop</h3>
+          <p>You shop for each recipe's ingredients. Part-packs, leftovers, waste, a bigger bill, and the specials missed.</p>
+        </div>
+        <div class="card on">
+          <p class="tag">Provisioning first: how restaurants work</p>
+          <h3>One list, many meals</h3>
+          <p>Start with what's best in the markets this week, to complement what's already in your kitchen. One provisioned list, many dinner options, all week.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="in">
+      <p class="kicker">What Fooderer does</p>
+      <h2>A professional providore, and your own Kitchen Coach.</h2>
+      <div class="split">
+        <div class="card">
+          <p class="tag">Every week</p>
+          <h3>The providore curates</h3>
+          <p>Every Thursday your Providore's Report lands: 22 dinner options built from your supermarket's specials, 16 quick weeknights and 6 for the weekend. Tick what appeals and your shop is curated to your picks, priced line by line.</p>
+        </div>
+        <div class="card">
+          <p class="tag">Every day</p>
+          <h3>Your Kitchen Coach sees it through</h3>
+          <p>A chef and food management expert, on call 24/7. Three dinners for tonight from what you already have, a nudge to move something from the freezer, and help at the bench, step by step.</p>
+        </div>
+      </div>
+      <p class="note">Not a meal kit. Not a recipe plan. No app to download: just text or talk to your Fooderer.</p>
+    </div>
+  </section>
+
+  <section class="band cream">
+    <div class="in">
+      <p class="kicker">Made for your kitchen</p>
+      <h2>Every report is curated for one household. Yours.</h2>
+      <div class="five">
+        <div><h3>Household</h3><p>Who you feed, and the portions that suit them.</p></div>
+        <div><h3>Tastes</h3><p>The cuisines, proteins and cooking methods you love.</p></div>
+        <div><h3>Diet</h3><p>Your diet choices, respected every night.</p></div>
+        <div><h3>Budget</h3><p>The shop and each meal, priced before you leave home.</p></div>
+        <div><h3>Stash</h3><p>What's already in your pantry, fridge and freezer.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band dark">
+    <div class="in">
+      <p class="kicker">Independent</p>
+      <h2>On your side of the shelf.</h2>
+      <p class="body">Fooderer doesn't sell food. Think what Uber Eats did for takeaway: we don't make the food, we provision the supply. Your Providore's Report is built from the specials at the supermarket you already use.</p>
+      <p class="body">Every retailer can be a partner; none will be an owner. Fooderer stays on the household's side, which is the whole point.</p>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="in two">
+      <div>
+        <p class="kicker">Who's behind Fooderer</p>
+        <h2>Rob Keogh, Founder and Director</h2>
+        <p class="body">Fooderer brings the way a professional kitchen is provisioned into the home. Rob has spent his working life on each side of that idea.</p>
+        <div class="careers">
+          <div><p class="tag">The food</p><p>Owned and ran three Sydney restaurants over ten years.</p></div>
+          <div><p class="tag">The shelf</p><p>Ten years in FMCG consumer marketing for major brands. Patented Scanzap, a 2013 ad:tech San Francisco mobile innovation finalist.</p></div>
+          <div><p class="tag">The platform</p><p>Senior Solutions Architect, and the architect of Fooderer's data model and build.</p></div>
+        </div>
+        <p class="body" style="margin-top:1.6rem"><a class="inline" href="https://www.linkedin.com/in/robkeoghsyd/" target="_blank" rel="noopener">Rob on LinkedIn &rarr;</a></p>
+      </div>
+      <div class="ph"><img src="/img/IMG_BEEF_BOURGUIGNON_01.jpg" alt="Beef bourguignon with potato mash and green beans" loading="lazy"></div>
+    </div>
+  </section>
+
+  <section class="band dark">
+    <div class="in">
+      <p class="kicker">Where we're up to</p>
+      <h2>From pilot to every Australian kitchen.</h2>
+      <div class="steps">
+        <div><b>2027</b><p>A pilot with 100 households, mid-year, then a free public launch.</p></div>
+        <div><b>2028</b><p>Premium plans for diet-focused households, and our first brand partners.</p></div>
+        <div><b>Beyond</b><p>Providore's Reports for every major supermarket, and Fooderer right there on the kitchen bench.</p></div>
+      </div>
+      <div class="btns">
+        <a class="btn" href="/profile-setup/">Join the 2027 pilot</a>
+        <a class="btn ghost" href="/a-week-with-fooderer/">Watch a week with Fooderer</a>
+        <a class="btn ghost" href="/contact-fooderer/?enquiry=investor">Request an investor briefing</a>
+      </div>
+    </div>
+  </section>
+
 </div>
 </main>
 <footer class="sitefoot"><div class="in">
