@@ -61,6 +61,24 @@
 .ab .btn.ghost{border-color:var(--ink-2);color:var(--ink-2)}
 .ab .dark .btn.ghost{border-color:#F4F2E6;color:#F4F2E6}
 .ab a.inline{color:var(--lime-d);font-weight:600}
+.ab .ucm{display:grid;grid-template-columns:1fr auto 1.5fr auto 1.2fr;gap:14px;align-items:stretch;margin-top:2.4rem}
+.ab .ucm .col{background:var(--cream);border-radius:18px;padding:22px}
+.ab .ucm .col h3{display:flex;align-items:baseline;gap:.5rem}
+.ab .ucm .col h3 span{font:700 .8rem Quicksand,sans-serif;color:var(--lime-d);text-transform:uppercase;letter-spacing:.06em}
+.ab .ucm .col p{font-size:.92rem;color:var(--soft);margin-top:.35rem}
+.ab .ucm .x{align-self:center;font:300 2.6rem 'DM Sans',sans-serif;color:var(--lime-d)}
+.ab .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:.9rem}
+.ab .chips span{background:#fff;border:1px solid var(--rule);border-radius:999px;padding:4px 11px;font-size:.85rem;color:var(--ink-2)}
+.ab .eq{display:flex;align-items:center;gap:14px;margin:2rem 0 1rem;font:600 1.05rem Poppins,sans-serif;color:var(--ink-2)}
+.ab .eq b{font:700 2rem Poppins,sans-serif;color:var(--lime-d)}
+.ab .dishes{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.ab .dish{border-radius:16px;overflow:hidden;background:var(--dark);color:#d9d8cc}
+.ab .dish img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.ab .dish div{padding:14px 16px}
+.ab .dish h3{color:#fff;font-size:1rem}
+.ab .dish p{font-size:.82rem;color:#c2db2a;margin-top:.3rem;font-family:Quicksand,sans-serif;font-weight:700}
+.ab .lib{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,3vw,40px);margin-top:2.4rem;padding-top:2rem;border-top:1px solid var(--rule)}
+@media(max-width:860px){.ab .ucm{grid-template-columns:1fr}.ab .ucm .x{justify-self:center;line-height:1}.ab .dishes{grid-template-columns:1fr 1fr}.ab .lib{grid-template-columns:1fr}}
 @media(max-width:860px){.ab .split,.ab .two,.ab .careers,.ab .steps{grid-template-columns:1fr}.ab .five{grid-template-columns:1fr 1fr}.ab .ph{aspect-ratio:4/3}}
 </style>
 
@@ -116,7 +134,51 @@
     </div>
   </section>
 
+
   <section class="band">
+    <div class="in">
+      <p class="kicker">The Universal Cooking Method</p>
+      <h2>Pick a protein. Choose a flavour. Cook it your way.</h2>
+      <p class="body">In a village in Vietnam or a town in Tuscany, dinner isn't cooked from a recipe. It's cooked from what's at hand, with flavours families have known for generations. Fooderer works the same way: start with a protein, choose a flavour profile, then the cooking method that best carries that flavour to the plate.</p>
+      <div class="ucm">
+        <div class="col">
+          <h3>Protein <span>7 food types</span></h3>
+          <p>What's best at the market this week, and what's already in your kitchen.</p>
+          <div class="chips"><span>Chicken</span><span>Beef</span><span>Lamb</span><span>Pork</span><span>Fish &amp; seafood</span><span>Eggs</span><span>Legumes &amp; vegetables</span></div>
+        </div>
+        <div class="x" aria-hidden="true">&times;</div>
+        <div class="col">
+          <h3>Flavour <span>16 cuisines</span></h3>
+          <p>The aromatics, herbs, spices and sauces that make a cuisine taste like itself.</p>
+          <div class="chips"><span>Italian</span><span>French</span><span>Spanish</span><span>Greek &amp; Mediterranean</span><span>Middle Eastern &amp; Turkish</span><span>Moroccan &amp; North African</span><span>Indian</span><span>Thai</span><span>Vietnamese</span><span>Chinese</span><span>Japanese</span><span>Korean</span><span>Malaysian &amp; Indonesian</span><span>Mexican</span><span>Cajun &amp; Southern</span><span>Australian &amp; British</span></div>
+        </div>
+        <div class="x" aria-hidden="true">&times;</div>
+        <div class="col">
+          <h3>Method <span>10 ways to cook</span></h3>
+          <p>Master a handful and you can cook almost anything.</p>
+          <div class="chips"><span>Pan fry</span><span>Stir fry</span><span>Grill &amp; barbecue</span><span>Roast</span><span>Bake &amp; tray bake</span><span>Simmer</span><span>Braise &amp; slow cook</span><span>Steam &amp; poach</span><span>Rice &amp; grains</span><span>Assemble</span></div>
+        </div>
+      </div>
+      <div class="eq"><b>=</b> More than 1,000 combinations. Dinner without the recipe hunt.</div>
+      <div class="dishes">
+        <div class="dish"><img src="/img/IMG_MC-003_01.jpg" alt="Butter chicken with rice and naan" loading="lazy"><div><h3>Butter chicken</h3><p>Chicken &times; Indian &times; Simmer</p></div></div>
+        <div class="dish"><img src="/img/IMG_MC-008_01.jpg" alt="Thai green chicken curry with rice" loading="lazy"><div><h3>Thai green curry</h3><p>Chicken &times; Thai &times; Slow cook</p></div></div>
+        <div class="dish"><img src="/img/IMG_MC-094_01.jpg" alt="Lemongrass pork noodles with greens" loading="lazy"><div><h3>Lemongrass pork noodles</h3><p>Pork &times; Vietnamese &times; Stir fry</p></div></div>
+        <div class="dish"><img src="/img/IMG_MC-047_01.jpg" alt="Mussels in chilli tomato sauce with bread" loading="lazy"><div><h3>Chilli-tomato mussels</h3><p>Seafood &times; Mediterranean &times; Steam</p></div></div>
+      </div>
+      <div class="lib">
+        <div>
+          <h3>A chef's repertoire, not a recipe book</h3>
+          <p class="body">Not every combination belongs on a plate. So every meal your Fooderer suggests is guided by a library of tested meal concepts: the dishes Australians love most, rebuilt by protein, flavour and method, with the portions, pantry items and cooking times that make them work.</p>
+        </div>
+        <div>
+          <h3>Endless options, always grounded</h3>
+          <p class="body">The library is the reference, not the limit. Your Fooderer creates new dinners from what's in this week's shop and your kitchen, within the house style, the way a head chef develops a new dish. Then planning dinner is as easy as picking a restaurant and choosing from the menu.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="band cream">
     <div class="in">
       <p class="kicker">What Fooderer does</p>
       <h2>A professional providore, and your own Kitchen Coach.</h2>
@@ -136,7 +198,7 @@
     </div>
   </section>
 
-  <section class="band cream">
+  <section class="band">
     <div class="in">
       <p class="kicker">Made for your kitchen</p>
       <h2>Every report is curated for one household. Yours.</h2>
