@@ -23,14 +23,33 @@
   <nav aria-label="Main"><a href="/">Home</a><a href="/about-fooderer/">About</a><a href="/contact-fooderer/">Contact</a><a class="cta" href="/contact-fooderer/">Contact us</a></nav>
 </div></header>
 <main id="main">
-<div class="page">
-  <p class="kicker">Contact</p>
-  <h1>Talk to Fooderer.</h1>
-  <p class="lede">Questions about the pilot, partnerships or an investor briefing: send us a note and Rob will reply.</p>
-  <div class="todo"><b>Move across from the current site:</b> any contact details or text on today's Contact page.</div>
-  <div class="formbox">
-      <div class="todo"><b>HubSpot form goes here.</b> In HubSpot: Marketing &rarr; Forms &rarr; "Contact and investor enquiry" &rarr; Share &rarr; Embed code. Paste the code in place of this box (in <code>contact-fooderer/index.html</code>).</div>
+<style>
+.contact{max-width:1200px;margin:0 auto;padding:clamp(40px,6vw,80px) max(5vw,16px);display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,5vw,72px);align-items:start}
+.contact h1{font:700 clamp(2.4rem,4.6vw,3.85rem)/1.02 Poppins,sans-serif;color:var(--ink-2);margin:0 0 .6rem;letter-spacing:-.01em}
+.contact .kicker{font:700 .95rem Quicksand,sans-serif;color:var(--lime-d);margin:0 0 .5rem}
+.contact .lede{font-size:1.125rem;margin:0}
+.contact .details{margin-top:2rem;display:grid;gap:1.4rem}
+.contact .details div{border-top:1px solid var(--rule);padding-top:1rem}
+.contact .details h2{font:700 .8rem Quicksand,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--soft);margin:0 0 .35rem}
+.contact address{font-style:normal}
+.contact .details a{color:var(--lime-d);font-weight:600}
+.contact .formbox{margin:0;padding:clamp(16px,2.5vw,28px);border-radius:20px}
+@media(max-width:900px){.contact{grid-template-columns:1fr}}
+</style>
+<div class="contact">
+  <div>
+    <p class="kicker">Contact</p>
+    <h1>Talk to<br>Fooderer.</h1>
+    <p class="lede">A question about the pilot, a partnership, or an investor briefing: send us a note and Rob will reply.</p>
+    <div class="details">
+      <div><h2>Email</h2><p><a href="mailto:support@fooderer.com">support@fooderer.com</a></p></div>
+      <div><h2>Address</h2><address>iMobileMedia<br>Elizabeth Street<br>Redfern NSW 2016</address></div>
+      <div><h2>Pilot households</h2><p>Want to join the 2027 pilot? <a href="/profile-setup/">Sign up here</a>.</p></div>
     </div>
+  </div>
+  <div class="formbox">
+    <div class="todo"><b>HubSpot form goes here.</b> Send Claude the embed code for the "Contact us" form.</div>
+  </div>
 </div>
 </main>
 <footer class="sitefoot"><div class="in">
